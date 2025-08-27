@@ -1,0 +1,15 @@
+.env
+
+/venv
+
+/.vscode
+
+/emergency_calls
+/results
+
+/correction/__pycache__
+/diarization/__pycache__
+/gui/__pycache__
+/tests/__pycache__
+/transcription/__pycache__
+/utils/__pycache__
